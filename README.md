@@ -1,4 +1,4 @@
-# 04｜帳票の Web 化（単位量計量印字記録）
+# 05｜帳票の Web 化（単位量計量印字記録）
 
 2026-12-23 AIハンズオン、15:10 からのグループワークで使います。データはすべて架空です。
 
@@ -6,11 +6,11 @@
 
 ```powershell
 cd C:\20261223\git
-git clone https://github.com/rmahara/namacon-legacy-shukka.git
-git clone https://github.com/rmahara/04-20261223-shukka-practice.git
+git clone https://github.com/rmahara/04-20261223-legacy-shukka.git
+git clone https://github.com/rmahara/05-20261223-new-shukka.git
 ```
 
-`namacon-legacy-shukka` が今のシステム（Windows アプリ）、`04-20261223-shukka-practice` が新しいシステムを作るフォルダです。
+`04-20261223-legacy-shukka` が今のシステム（Windows アプリ）、`05-20261223-new-shukka` が新しいシステムを作るフォルダです。
 
 ## 中身
 
@@ -24,8 +24,8 @@ git clone https://github.com/rmahara/04-20261223-shukka-practice.git
 
 ## 演習
 
-1. **分析**: Claude アプリで `namacon-legacy-shukka` を開き、帳票と今のシステムを調べます。このときだけ、元のソースコードを AI に読ませて OK です。
-2. **仕様書**: このフォルダ（04）を開いて、新しいチャットで始めます。ここからは、元のソースコードを AI に読ませません。
+1. **分析**: Claude アプリで `04-20261223-legacy-shukka` を開き、帳票と今のシステムを調べます。このときだけ、元のソースコードを AI に読ませて OK です。
+2. **仕様書**: このフォルダ（05）を開いて、新しいチャットで始めます。ここからは、元のソースコードを AI に読ませません。
 3. **実装・テスト**: 新しいチャットで、出力条件の画面を1つ作ります。「プレビュー」を押すと、PDF を画面の中か別タブに表示します。マスタなどの画面は作りません。
 
 ## SQLite の注意点
